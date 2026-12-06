@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ed9a34&height=120&section=header" width="100%"/>
 
-<h1 align="center">👋 안녕하세요, 개발자 $\bf{\rm{\color{#ed9a34}이나경}}$입니다 👋</h1>
+<h1 align="center">👋 안녕하세요, 프론트엔드 개발자입니다 👋</h1>
 
 <p align="center">
   언제나 사용자의 입장에서 문제를 바라보고 가치있는 경험을 제공하는 것이 저의 개발 철학입니다.
